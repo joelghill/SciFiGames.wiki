@@ -1,3 +1,3 @@
 Welcome to the SciFiGames wiki!
 
-[[internal link|test]]
+[[internal link|New test page]]
