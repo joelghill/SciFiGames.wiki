@@ -11,3 +11,6 @@ Before we jump in and start coding, we're going to need to download Love2D. Head
 We're also going to need a text editor of some sort. Any text editor will work, however some are easier to us than others. [NotePad++](https://notepad-plus-plus.org/), [Sublime Text](http://www.sublimetext.com/), or [ZeroBrain](http://studio.zerobrane.com/) are all great options and are recommended by the folks over at Love2D. If you are on Mac OS X, [Text Wrangler](http://www.barebones.com/products/textwrangler/) is another good option.
 
 
+Once you've got Love2D installed and a text editor, head on over to Lesson #1, or to any of the other lessons in the side bar. Have Fun!
+
+[[Lesson 1: Hello World!|Lesson 1: Hello World]]
