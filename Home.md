@@ -13,4 +13,4 @@ We're also going to need a text editor of some sort. Any text editor will work, 
 
 Once you've got Love2D installed and a text editor, head on over to Lesson #1, or to any of the other lessons in the side bar. Have Fun!
 
-[[Lesson 1: Hello World!|Lesson 1: Hello World]]
+[[Lesson 1: Hello World!|Lesson 1: Hello World!]]
